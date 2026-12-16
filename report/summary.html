@@ -1,0 +1,84 @@
+<!DOCTYPE html><html lang=en><head><meta charset=utf-8><title>Summary: Optimised vs. Naive Asset Allocation</title><style>
+@page {
+  size: A4;
+  margin: 12mm 16mm 14mm 16mm;
+  @bottom-left { content: "Optimised vs. naive asset allocation · Quantitative research · 16 December 2026"; font: 7pt "Liberation Sans", Arial, sans-serif; color: #666; }
+  @bottom-right { content: "Summary of the full research report"; font: 7pt "Liberation Sans", Arial, sans-serif; color: #666; }
+}
+* { box-sizing: border-box; }
+body { font-family: "Liberation Sans", Arial, sans-serif; font-size: 9.2pt; line-height: 1.42; color: #222; margin: 0; }
+h1 { font-size: 18pt; color: #0b2a55; margin: 0 0 6pt; line-height: 1.2; }
+.sub { color: #555; font-size: 8.6pt; border-top: 2px solid #0b2a55; padding-top: 4pt; margin-bottom: 10pt; }
+h2 { font-size: 12.5pt; color: #0b2a55; border-bottom: 1px solid #7f9cc0; padding-bottom: 4pt; margin: 13pt 0 7pt; page-break-after: avoid; }
+h3 { font-size: 10pt; color: #0b2a55; margin: 12pt 0 6pt; page-break-after: avoid; }
+p { margin: 0 0 7pt; }
+ul, ol { margin: 0 0 7pt; padding-left: 20pt; }
+li { margin-bottom: 3pt; }
+a { color: #1f5fb4; text-decoration: none; }
+.cards { display: flex; gap: 9pt; margin: 0 0 11pt; }
+.card { flex: 1; border: 1px solid #c7d3e3; border-left: 3px solid #0b2a55; padding: 5pt 8pt; }
+.card .lbl { font-size: 7.4pt; color: #444; text-transform: uppercase; letter-spacing: .3pt; line-height: 1.35; }
+.card .big { font-size: 15pt; font-weight: bold; color: #0b2a55; line-height: 1.3; }
+.card .small { font-size: 7.4pt; color: #444; line-height: 1.35; }
+table { width: 100%; border-collapse: collapse; font-size: 7.9pt; line-height: 1.33; margin: 0 0 9pt; page-break-inside: avoid; }
+th { background: #0b2a55; color: #fff; text-align: left; padding: 4pt 5pt; font-weight: bold; vertical-align: top; }
+td { padding: 2.6pt 5pt; border-bottom: 1px solid #dde3ea; vertical-align: top; }
+tbody tr:nth-child(odd) td { background: #f4f7fb; }
+td.r, th.r { text-align: right; }
+tr.hl td { font-weight: bold; }
+table.kd td:first-child { width: 24%; }
+.cap { font-size: 8pt; font-weight: bold; color: #0b2a55; margin: 8pt 0 4pt; page-break-after: avoid; }
+.fig { margin: 8pt 0 3pt; text-align: center; page-break-inside: avoid; }
+.fig img { width: 100%; }
+.row { display: flex; gap: 12pt; align-items: flex-start; page-break-inside: avoid; margin: 6pt 0 2pt; }
+.row > div { flex: 1; }
+.row img { width: 100%; }
+.src { font-size: 7.3pt; color: #666; margin: 2pt 0 4pt; }
+.box { border: 1px solid #c7d3e3; background: #f4f7fb; padding: 6pt 9pt; margin: 4pt 0 10pt; page-break-inside: avoid; }
+.refs li { font-size: 7.7pt; margin-bottom: 1.5pt; line-height: 1.35; }
+.disc { font-size: 7pt; color: #555; border-top: 1px solid #ccc; padding-top: 4pt; margin-top: 6pt; }
+.avoid { page-break-inside: avoid; }
+.avoid .row img { width: 90%; }
+table.split { page-break-inside: auto; }
+table.split tr { page-break-inside: avoid; }
+.pb { page-break-before: always; }
+code { font-family: "Liberation Mono", monospace; font-size: 8pt; }
+
+body{font-size:8.7pt;line-height:1.35}
+h1{font-size:16pt;margin-bottom:4pt}
+h2{font-size:11pt;margin:7pt 0 4pt}
+.cards{margin-bottom:8pt}
+.card .big{font-size:14pt}
+ol li{margin-bottom:3pt}
+.fig{margin:4pt 0 2pt}
+</style></head><body>
+<h1>Summary · Optimised vs. Naive Asset Allocation, 2016–2025</h1>
+<div class="sub">Quantitative research · Author: Bence Darvas · 16 December 2026 · Data to 31 December 2025 · Student research project</div>
+<div class="cards">
+<div class="card"><div class="lbl">Highest Sharpe ratio</div><div class="big">1.07</div><div class="small">Maximum Sharpe · vs. 0.78 for 60/40</div></div>
+<div class="card"><div class="lbl">Significance vs. 60/40</div><div class="big">p = 0.14</div><div class="small">Not significant at the 5% level</div></div>
+<div class="card"><div class="lbl">Lowest volatility</div><div class="big">6.8%</div><div class="small">Minimum variance · vs. 10.0% for 60/40</div></div>
+<div class="card"><div class="lbl">Forecast power of mean returns</div><div class="big">−0.09</div><div class="small">Correlation with next-quarter returns</div></div>
+</div>
+<h2>Question and design</h2>
+<p>Can an optimised allocation across six ETFs beat a 60/40 portfolio on a risk-adjusted basis over ten years, after trading costs? Universe: SPY, EFA, EEM, AGG, GLD, VNQ; BIL as risk-free rate. Five long-only strategies start with USD 100,000 at the end of 2015 and rebalance quarterly until the end of 2025 (40 rebalances). Each decision uses only the trailing 36 months, ending one month before the trade; at most 60% per ETF; 10 bp per dollar traded. Before running the test we wrote down that we expected maximum Sharpe to fail.</p>
+<div class="cap">Table 1 · Results, January 2016 – December 2025 (36-month window, 10 bp costs)</div>
+<table><thead><tr><th>Strategy</th><th class=r>Final value (USD)</th><th class=r>CAGR</th><th class=r>Volatility p.a.</th><th class=r>Sharpe ratio</th><th class=r>Max. drawdown</th></tr></thead><tbody>
+<tr><td>60/40</td><td class=r>253,642</td><td class=r>9.75%</td><td class=r>10.02%</td><td class=r>0.78</td><td class=r>−20.1%</td></tr>
+<tr><td>Equal weight</td><td class=r>239,597</td><td class=r>9.13%</td><td class=r>10.82%</td><td class=r>0.68</td><td class=r>−22.2%</td></tr>
+<tr><td>Minimum variance</td><td class=r>195,040</td><td class=r>6.91%</td><td class=r>6.76%</td><td class=r>0.73</td><td class=r>−17.6%</td></tr>
+<tr class="hl"><td>Maximum Sharpe</td><td class=r>303,993</td><td class=r>11.76%</td><td class=r>9.05%</td><td class=r>1.07</td><td class=r>−17.5%</td></tr>
+<tr><td>Risk parity</td><td class=r>204,827</td><td class=r>7.43%</td><td class=r>7.92%</td><td class=r>0.70</td><td class=r>−18.3%</td></tr>
+</tbody></table>
+<div class="fig"><img src="img/fig1_wealth.png" style="width:64%"></div>
+<div class="src">Source: Yahoo Finance adjusted month-end closes; own backtest. Costs are deducted from all figures.</div>
+<h2>Key findings</h2>
+<ol>
+<li><b>Maximum Sharpe won the backtest, but the win is fragile.</b> Against 60/40 the Sharpe difference is not significant (Jobson-Korkie/Memmel, p = 0.14). It beat equal weight in all nine test variants (p = 0.02). With a 24-month window its Sharpe ratio falls to 0.775, just below 60/40 (0.781), and in 2016–2020 minimum variance did better (1.33 vs. 1.20).</li>
+<li><b>The win came from concentrated positions, not from better forecasts.</b> The historical mean returns showed little evidence of reliable forecasting power (correlation −0.09 with next-quarter returns). The optimiser held only 2.1 effective ETFs on average, sold all bonds in June 2022 and held 60% gold from September 2024. Gold added 4.5 percentage points a year to its return.</li>
+<li><b>Minimum variance reliably cut risk, mostly through its bond weight.</b> Volatility fell by about a third in all nine variants. A control portfolio with 60% AGG and 8% in each other ETF already reaches 7.2%, so the bond weight explains about 87% of the reduction (69% if the other 40% is held in SPY alone). Risk parity spread risk widely but was no better than equal weight (p = 0.82).</li>
+</ol>
+<h2>Conclusion</h2>
+<p>Maximum Sharpe produced the best numbers, but through concentrated bets on recent winners that its own estimates could not justify, so an allocator should not rely on mean returns from a few years of data. Covariance-only strategies reduce risk reliably, yet much of that comes from simple choices such as the bond weight: constraints and asset mix matter more than the optimiser itself.</p>
+<div class="disc">Student research project; not investment advice. Past performance does not predict future results. Full methods and references: see the complete report.</div>
+</body></html>

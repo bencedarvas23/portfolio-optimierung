@@ -1,0 +1,6 @@
+Strategie A,Strategie B,Sharpe A (p.a.),Sharpe B (p.a.),Korrelation,z-Wert,p-Wert
+Maximum Sharpe,60/40,1.0706,0.7805,0.8156,1.4587,0.1446
+Maximum Sharpe,Gleichgewichtung,1.0706,0.6780,0.8685,2.3289,0.0199
+Maximum Sharpe,Minimum Variance,1.0706,0.7327,0.8865,2.1560,0.0311
+Maximum Sharpe,Risk Parity,1.0706,0.6969,0.9146,2.7356,0.0062
+Risk Parity,Gleichgewichtung,0.6969,0.6780,0.9655,0.2232,0.8234

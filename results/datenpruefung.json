@@ -1,0 +1,24 @@
+{
+  "hauptzeitraum": {
+    "zeitraum": "2012-11 bis 2025-12",
+    "monatsendkurse": 158,
+    "erwartete_monate": 158,
+    "fehlende_monate": [],
+    "doppelte_daten": 0,
+    "fehlende_kurse": 0,
+    "monatsrenditen": 157,
+    "fehlende_renditen": 0,
+    "extreme_renditen": []
+  },
+  "mit_60_monats_fenster": {
+    "zeitraum": "2010-11 bis 2025-12",
+    "monatsendkurse": 182,
+    "erwartete_monate": 182,
+    "fehlende_monate": [],
+    "doppelte_daten": 0,
+    "fehlende_kurse": 0,
+    "monatsrenditen": 181,
+    "fehlende_renditen": 0,
+    "extreme_renditen": []
+  }
+}

@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Optimised vs. Naive Asset Allocation – Quantitative Research</title>
+<style>
+@page {
+  size: A4;
+  margin: 15mm 18mm 17mm 18mm;
+  @bottom-left { content: "Optimised vs. naive asset allocation · Quantitative research · 16 December 2026"; font: 7pt "Liberation Sans", Arial, sans-serif; color: #666; }
+  @bottom-right { content: "Page " counter(page) " of " counter(pages); font: 7pt "Liberation Sans", Arial, sans-serif; color: #666; }
+}
+* { box-sizing: border-box; }
+body { font-family: "Liberation Sans", Arial, sans-serif; font-size: 9.2pt; line-height: 1.42; color: #222; margin: 0; }
+h1 { font-size: 18pt; color: #0b2a55; margin: 0 0 6pt; line-height: 1.2; }
+.sub { color: #555; font-size: 8.6pt; border-top: 2px solid #0b2a55; padding-top: 4pt; margin-bottom: 10pt; }
+h2 { font-size: 12.5pt; color: #0b2a55; border-bottom: 1px solid #7f9cc0; padding-bottom: 4pt; margin: 13pt 0 7pt; page-break-after: avoid; }
+h3 { font-size: 10pt; color: #0b2a55; margin: 12pt 0 6pt; page-break-after: avoid; }
+p { margin: 0 0 7pt; }
+ul, ol { margin: 0 0 7pt; padding-left: 20pt; }
+li { margin-bottom: 3pt; }
+a { color: #1f5fb4; text-decoration: none; }
+.cards { display: flex; gap: 9pt; margin: 0 0 11pt; }
+.card { flex: 1; border: 1px solid #c7d3e3; border-left: 3px solid #0b2a55; padding: 5pt 8pt; }
+.card .lbl { font-size: 7.4pt; color: #444; text-transform: uppercase; letter-spacing: .3pt; line-height: 1.35; }
+.card .big { font-size: 15pt; font-weight: bold; color: #0b2a55; line-height: 1.3; }
+.card .small { font-size: 7.4pt; color: #444; line-height: 1.35; }
+table { width: 100%; border-collapse: collapse; font-size: 7.9pt; line-height: 1.33; margin: 0 0 9pt; page-break-inside: avoid; }
+th { background: #0b2a55; color: #fff; text-align: left; padding: 4pt 5pt; font-weight: bold; vertical-align: top; }
+td { padding: 2.6pt 5pt; border-bottom: 1px solid #dde3ea; vertical-align: top; }
+tbody tr:nth-child(odd) td { background: #f4f7fb; }
+td.r, th.r { text-align: right; }
+tr.hl td { font-weight: bold; }
+table.kd td:first-child { width: 24%; }
+.cap { font-size: 8pt; font-weight: bold; color: #0b2a55; margin: 8pt 0 4pt; page-break-after: avoid; }
+.fig { margin: 8pt 0 3pt; text-align: center; page-break-inside: avoid; }
+.fig img { width: 100%; }
+.row { display: flex; gap: 12pt; align-items: flex-start; page-break-inside: avoid; margin: 6pt 0 2pt; }
+.row > div { flex: 1; }
+.row img { width: 100%; }
+.src { font-size: 7.3pt; color: #666; margin: 3pt 0 9pt; }
+.box { border: 1px solid #c7d3e3; background: #f4f7fb; padding: 6pt 9pt; margin: 4pt 0 10pt; page-break-inside: avoid; }
+.refs li { font-size: 7.7pt; margin-bottom: 1.5pt; line-height: 1.35; }
+.disc { font-size: 7.2pt; color: #555; border-top: 1px solid #ccc; padding-top: 6pt; margin-top: 12pt; }
+.avoid { page-break-inside: avoid; }
+.avoid .row img { width: 90%; }
+table.split { page-break-inside: auto; }
+table.split tr { page-break-inside: avoid; }
+.pb { page-break-before: always; }
+code { font-family: "Liberation Mono", monospace; font-size: 8pt; }
+</style></head><body>
+
+<h1>Optimised vs. Naive Asset Allocation: Five Multi-Asset Strategies, 2016–2025</h1>
+<div class="sub">Quantitative research · Author: Bence Darvas · 16 December 2026 · Data to 31 December 2025 · Student research project</div>
+
+<div class="cards">
+  <div class="card"><div class="lbl">Highest Sharpe ratio</div><div class="big">1.07</div><div class="small">Maximum Sharpe · vs. 0.78 for 60/40</div></div>
+  <div class="card"><div class="lbl">Significance vs. 60/40</div><div class="big">p = 0.14</div><div class="small">Not significant at the 5% level</div></div>
+  <div class="card"><div class="lbl">Lowest volatility</div><div class="big">6.8%</div><div class="small">Minimum variance · vs. 10.0% for 60/40</div></div>
+  <div class="card"><div class="lbl">Forecast power of mean returns</div><div class="big">−0.09</div><div class="small">Correlation with next-quarter returns</div></div>
+</div>
+
+<p>We test whether portfolio optimisation adds value over simple allocation rules in a universe of six US-listed ETFs covering US, developed and emerging-market equities, US bonds, gold and US real estate. Five long-only strategies start with USD 100,000 at the end of 2015 and rebalance quarterly until the end of 2025. Each decision uses only data that ended one month before the trade. Against our expectation, which we wrote down before running the test, the maximum Sharpe portfolio delivered the highest risk-adjusted return (Sharpe ratio 1.07 vs. 0.78 for 60/40) and the highest final value (USD 304k vs. 254k).</p>
+<p>We do not read this as evidence that the method works. The lead over 60/40 is not statistically significant, it disappears with a 24-month estimation window, and it was earned almost entirely in 2021–2025 through two concentrated positions: selling all bonds in June 2022 and holding 60% gold from September 2024. The historical mean returns behind these decisions showed little evidence of reliable forecasting power. The robust result is minimum variance, which cut realised volatility by about a third in all nine test variants; most of that reduction comes from its 60% bond weight rather than from the optimisation itself.</p>
+
+<div class="fig"><img src="img/fig1_wealth.png" alt="Wealth paths"></div>
+<div class="src">Source: Yahoo Finance adjusted month-end closes; own backtest. Grey bands: Covid-19 sell-off (Feb–Apr 2020) and the 2022 rate shock (Feb–Oct 2022).</div>
+
+<table class="kd"><thead><tr><th colspan="2">Research design</th></tr></thead><tbody>
+<tr><td>Research question</td><td>Can an optimised allocation across six ETFs achieve a better risk-adjusted return than a 60/40 portfolio over ten years, after trading costs?</td></tr>
+<tr><td>Universe</td><td>SPY, EFA, EEM, AGG, GLD, VNQ (all USD); BIL (1–3 month T-bills) as the risk-free rate</td></tr>
+<tr><td>Test period</td><td>Jan 2016 – Dec 2025: 120 months, 40 quarterly rebalances; estimates from the trailing 36 months, ending one month before each trade</td></tr>
+<tr><td>Constraints / costs</td><td>Long-only, fully invested, at most 60% per ETF · 10 bp per dollar traded</td></tr>
+<tr><td>Main hypothesis</td><td>Set in advance: maximum Sharpe beats both benchmarks on the realised Sharpe ratio after costs (we expected it to fail)</td></tr>
+</tbody></table>
+
+<div class="cap">Table 1 · Results, January 2016 – December 2025 (36-month estimation window, 10 bp costs)</div>
+<table><thead><tr><th>Strategy</th><th class=r>Final value (USD)</th><th class=r>CAGR</th><th class=r>Volatility p.a.</th><th class=r>Sharpe ratio</th><th class=r>Max. drawdown</th><th class=r>Traded (USD)</th><th class=r>Costs (USD)</th></tr></thead><tbody><tr><td>60/40</td><td class=r>253,642</td><td class=r>9.75%</td><td class=r>10.02%</td><td class=r>0.78</td><td class=r>−20.1%</td><td class=r>287,953</td><td class=r>288</td></tr><tr><td>Equal weight</td><td class=r>239,597</td><td class=r>9.13%</td><td class=r>10.82%</td><td class=r>0.68</td><td class=r>−22.2%</td><td class=r>317,341</td><td class=r>317</td></tr><tr><td>Minimum variance</td><td class=r>195,040</td><td class=r>6.91%</td><td class=r>6.76%</td><td class=r>0.73</td><td class=r>−17.6%</td><td class=r>514,608</td><td class=r>515</td></tr><tr class="hl"><td>Maximum Sharpe</td><td class=r>303,993</td><td class=r>11.76%</td><td class=r>9.05%</td><td class=r>1.07</td><td class=r>−17.5%</td><td class=r>1,155,047</td><td class=r>1,155</td></tr><tr><td>Risk parity</td><td class=r>204,827</td><td class=r>7.43%</td><td class=r>7.92%</td><td class=r>0.70</td><td class=r>−18.3%</td><td class=r>399,655</td><td class=r>400</td></tr></tbody></table>
+<div class="src">Sharpe ratio: annualised mean of monthly net returns in excess of BIL divided by their standard deviation. Maximum drawdown on month-end values, including the starting capital. Costs are already deducted from all return figures.</div>
+
+<h2>Key findings</h2>
+<ol>
+<li><b>Maximum Sharpe won the backtest, but the win is fragile.</b> It led on Sharpe ratio, CAGR (11.8%) and maximum drawdown (−17.5%). A Jobson-Korkie test with Memmel's correction gives p = 0.14 against 60/40 (p = 0.02 against equal weight, which it beat in all nine test variants). With a 24-month window its Sharpe ratio falls to 0.775, just below 60/40 (0.781), and it suffers the largest drawdown of all strategies (−22.6%). In 2016–2020 minimum variance had the higher Sharpe ratio (1.33 vs. 1.20).</li>
+<li><b>The win came from concentrated positions, not from better forecasts.</b> Across all 40 rebalances and six ETFs, the 36-month mean return correlated at −0.09 with the following quarter's return. The optimiser held on average only 2.1 effective ETFs and hit the 60% cap in 31 of 40 quarters. Gold alone contributed 4.5 percentage points a year to its return, and 8.1 points a year in 2021–2025. It overtook 60/40 for good only in March 2025.</li>
+<li><b>Minimum variance did what it promised, mostly through its bond weight. Risk parity diversified but did not outperform.</b> Minimum variance cut volatility to 6.8% from 10.0% for 60/40 and held 60% bonds at every rebalance. A control portfolio with the same 60% in AGG and 8% in each other ETF already reaches 7.2%, so the bond weight explains about 87% of the reduction (69% if the other 40% is held in SPY alone). Risk parity spread risk across all six ETFs and had a smaller drawdown than equal weight (−18.3% vs. −22.2%), but its Sharpe ratio (0.70) was no better than equal weight (p = 0.82).</li>
+</ol>
+
+
+
+<h2>1. Data and methodology</h2>
+<h3>Strategies</h3>
+<div class="cap">Table 2 · The five strategies</div>
+<table><thead><tr><th style="width:18%">Strategy</th><th style="width:47%">Rule</th><th>Inputs estimated</th></tr></thead><tbody>
+<tr><td>60/40</td><td>60% SPY, 40% AGG</td><td>None</td></tr>
+<tr><td>Equal weight</td><td>1/6 in each ETF</td><td>None</td></tr>
+<tr><td>Minimum variance</td><td>Minimise w′Σw</td><td>Covariance matrix Σ</td></tr>
+<tr><td>Maximum Sharpe</td><td>Maximise (w′μ − r<sub>f</sub>) / √(w′Σw)</td><td>Mean returns μ, Σ, risk-free rate r<sub>f</sub></td></tr>
+<tr><td>Risk parity</td><td>Each ETF contributes 1/6 of risk: w<sub>i</sub>(Σw)<sub>i</sub> / w′Σw = 1/6</td><td>Σ</td></tr>
+</tbody></table>
+<p>Equal weight uses the same six ETFs as the optimisers: if an optimiser beats 60/40 but not equal weight, the gain comes from the broader universe, not from the optimisation. The optimisations use <code>scipy.optimize.minimize</code> (SLSQP); maximum Sharpe is solved from 21 starting points and the best solution kept. Convergence and all bounds are checked after every solve.</p>
+
+<h3>Data</h3>
+<p>Daily closes adjusted for splits and distributions come from Yahoo Finance (downloaded 16 December 2026 and stored with source and timestamp). Month-end is the last trading day on which all seven tickers have a price. The main sample has 158 month-end prices (November 2012 – December 2025) and 157 monthly returns, with no missing months, no duplicates and no monthly return beyond ±20%; the 60-month robustness test reaches back to November 2010. Three returns were checked by hand from unadjusted prices and dividends, e.g. SPY in December 2015: (203.87 + 1.212) / 208.69 − 1 = −1.73%, identical to the adjusted series.</p>
+
+<h3>Backtest mechanics</h3>
+<ul>
+<li><b>No look-ahead.</b> The first decision (end-December 2015) uses returns from December 2012 to November 2015; the last (end-September 2025) uses September 2022 to August 2025.</li>
+<li><b>Weight drift and costs.</b> Positions drift with prices between quarter-ends. Costs are wealth × 0.10% × the sum of absolute weight changes; the initial purchase costs USD 100.</li>
+<li><b>Validation.</b> 17 automated tests check the cost logic, the timing of every estimation window and more. The most important one replaces all returns from January 2020 with random numbers: every result up to December 2019 stays identical for all five strategies, which rules out look-ahead bias. An Excel workbook recomputes the first three months of 60/40 with formulas and matches the code to the cent.</li>
+</ul>
+
+<h2>2. Results</h2>
+<div class="cap">Table 3 · Pre-registered questions and answers</div>
+<table><thead><tr><th>Question set before the test</th><th>Evidence</th><th>Verdict</th></tr></thead><tbody>
+<tr><td>Does maximum Sharpe achieve a higher Sharpe ratio than both benchmarks after costs?</td><td>1.07 vs. 0.78 (60/40) and 0.68 (equal weight); p = 0.14 and 0.02</td><td>Yes in the base case, but not significant against 60/40 and not robust (Section 4)</td></tr>
+<tr><td>Does minimum variance lower realised volatility?</td><td>6.8% vs. 10.0% and 10.8%; 6.7%–6.8% in all nine variants</td><td>Confirmed, mostly via the 60% bond weight (control: 7.2%)</td></tr>
+<tr><td>Does risk parity beat maximum Sharpe on Sharpe ratio?</td><td>0.70 vs. 1.07</td><td>Rejected</td></tr>
+<tr><td>Does risk parity have a smaller drawdown than equal weight?</td><td>−18.3% vs. −22.2%</td><td>Confirmed</td></tr>
+</tbody></table>
+
+<div class="cap">Table 4 · Are the Sharpe ratio differences significant? (Jobson-Korkie test with Memmel correction)</div>
+<table><thead><tr><th>Comparison</th><th class=r>Sharpe A</th><th class=r>Sharpe B</th><th class=r>Return correlation</th><th class=r>z-statistic</th><th class=r>p-value</th></tr></thead><tbody><tr><td>Maximum Sharpe vs. 60/40</td><td class=r>1.07</td><td class=r>0.78</td><td class=r>0.82</td><td class=r>1.46</td><td class=r>0.145</td></tr><tr><td>Maximum Sharpe vs. Equal weight</td><td class=r>1.07</td><td class=r>0.68</td><td class=r>0.87</td><td class=r>2.33</td><td class=r>0.020</td></tr><tr><td>Maximum Sharpe vs. Minimum variance</td><td class=r>1.07</td><td class=r>0.73</td><td class=r>0.89</td><td class=r>2.16</td><td class=r>0.031</td></tr><tr><td>Maximum Sharpe vs. Risk parity</td><td class=r>1.07</td><td class=r>0.70</td><td class=r>0.91</td><td class=r>2.74</td><td class=r>0.006</td></tr><tr><td>Risk parity vs. Equal weight</td><td class=r>0.70</td><td class=r>0.68</td><td class=r>0.97</td><td class=r>0.22</td><td class=r>0.823</td></tr></tbody></table>
+<div class="src">Two-sided test on 120 monthly excess returns. It assumes independent, normally distributed returns, so the p-values are approximate. Ledoit and Wolf (2008) propose a bootstrap version that is robust to fat tails and autocorrelation.</div>
+
+<div class="row">
+<div><img src="img/fig5_drawdown.png" alt="Drawdowns 2022"></div>
+<div>
+<p><b>2022: when diversification failed.</b> All five strategies reached their deepest drawdown in September or October 2022, when equities and bonds fell together (SPY −18.2%, AGG −13.0% in 2022). The bond-heavy strategies were only slightly better protected: minimum variance lost 17.6% and risk parity 18.3%, against 20.1% for 60/40. Their low estimated risk relied on the stock-bond correlation, which was between −0.30 and 0.05 in every estimation window up to 2021 and jumped to 0.67 in 2022.</p>
+<p>Maximum Sharpe recovered first because it had sold all bonds in June 2022 and bought gold, which held its value. That switch is the first of the two positions behind its result.</p>
+</div></div>
+
+<h3>What does the optimiser add to minimum variance?</h3>
+<div class="row">
+<div><img src="img/fig6_bond_control.png" alt="Bond weight control"></div>
+<div>
+<p>Minimum variance put 60% into AGG at every rebalance. To separate the effect of that bond weight from the optimisation, we add a control portfolio with the same 60% in AGG and 8% in each of the other five ETFs, rebalanced and charged in the same way. It lowers volatility from 10.0% to 7.2%, about 87% of the total reduction. That share depends on how the control fills the other 40%: with 60% AGG and 40% SPY, volatility is 7.8% and the bond weight explains about 69%. Against the first control, the optimisation adds only 0.4 percentage points of volatility reduction, but a higher Sharpe ratio (0.73 vs. 0.50; p = 0.07, not significant at 5%), because it filled the other 40% with gold and US equities rather than emerging markets and REITs.</p>
+</div></div>
+
+<h2>3. Why maximum Sharpe won</h2>
+<div class="fig"><img src="img/fig2_weights.png" alt="Weights"></div>
+<div class="src">Source: own backtest. Weights are the targets set at each rebalance; between rebalances, actual weights drift with prices.</div>
+<p>Minimum variance always put the maximum 60% into AGG, the least volatile ETF, so the cap rather than the optimiser set its largest position. Risk parity held all six ETFs at every date (on average 3.8 effective holdings). Maximum Sharpe concentrated on two or three ETFs (2.1 effective holdings) and moved between them. It traded 4.0 times as much as 60/40, but at 10 bp this cost only USD 1,155 over ten years, too little to explain any of the differences.</p>
+
+<div class="cap">Table 5 · The two decisions that drove the result</div>
+<table><thead><tr><th>Rebalance</th><th>What the 36-month window showed (mean p.a.)</th><th>Weights chosen</th><th>What followed</th></tr></thead><tbody>
+<tr><td>June 2022</td><td>SPY 16.9%, GLD 12.1%, AGG 0.0%</td><td>SPY 54%, GLD 46%, AGG 0%</td><td>Jul–Dec 2022: AGG −3.2%, GLD +0.7%, SPY +2.3%</td></tr>
+<tr><td>September 2024</td><td>GLD 11.2%, SPY 10.4%, AGG −1.8%</td><td>GLD 60%, SPY 40%, AGG 0%</td><td>Oct 2024–Dec 2025: GLD +63.1%, SPY +20.7%, AGG +3.9%</td></tr>
+</tbody></table>
+<p>Both decisions extrapolated the recent past. In June 2022 the bond window mean had dropped to almost zero, so bonds were removed. In September 2024 gold had a similar mean to SPY but lower volatility (13.2% vs. 17.9%) and a correlation of only 0.31 with SPY, so it received the maximum weight just before gold's strongest run in decades. In effect these were trend-following bets. They paid off in this decade, but nothing in the estimates suggested they were reliable.</p>
+
+<h3>The estimates were as uncertain as theory predicts</h3>
+<p>The standard error of a mean return is σ/√n. With 36 monthly observations, it is about 6–9 percentage points a year for the equity ETFs and gold, as large as the returns themselves (Table 6). At the first rebalance the estimate for gold was −14.9% a year; gold then returned 14.6% a year over 2016–2025.</p>
+<div class="cap">Table 6 · Estimates at the first rebalance (December 2015) and what followed</div>
+<table><thead><tr><th>ETF</th><th class=r>Estimated mean p.a.</th><th class=r>Standard error p.a.</th><th class=r>95% interval</th><th class=r>Realised 2016–2025 p.a.</th></tr></thead><tbody><tr><td>SPY · US equity</td><td class=r>15.5%</td><td class=r>6.1%</td><td class=r>3.5% to 27.4%</td><td class=r>14.7%</td></tr><tr><td>EFA · developed ex-US</td><td class=r>7.0%</td><td class=r>7.3%</td><td class=r>−7.4% to 21.4%</td><td class=r>8.2%</td></tr><tr><td>EEM · emerging markets</td><td class=r>−3.8%</td><td class=r>8.7%</td><td class=r>−20.8% to 13.1%</td><td class=r>7.8%</td></tr><tr><td>AGG · US bonds</td><td class=r>1.5%</td><td class=r>1.8%</td><td class=r>−2.0% to 4.9%</td><td class=r>2.0%</td></tr><tr><td>GLD · gold</td><td class=r>−14.9%</td><td class=r>9.2%</td><td class=r>−33.0% to 3.2%</td><td class=r>14.6%</td></tr><tr><td>VNQ · US REITs</td><td class=r>12.2%</td><td class=r>8.6%</td><td class=r>−4.7% to 29.0%</td><td class=r>5.1%</td></tr></tbody></table>
+<div class="src">Estimates: arithmetic mean of monthly returns Dec 2012 – Nov 2015 × 12. Realised: compound annual return Jan 2016 – Dec 2025.</div>
+
+<div class="avoid">
+<div class="row">
+<div><img src="img/fig3_est_vs_real.png" alt="Estimated vs realised"></div>
+<div><img src="img/fig4_frontier.png" alt="Efficient frontier"></div>
+</div>
+<div class="src">Left: each dot is one quarter; the estimate is the portfolio's expected return from the 36-month window. Right: estimated risk and return of each strategy's first portfolio, as seen in December 2015.</div>
+</div>
+<p>The maximum Sharpe portfolio expected between 1.3% and 5.6% per quarter and realised between −8.3% and 13.2%. Across all ETFs and dates, estimated and subsequent returns correlated at −0.09. The ranking of the six ETFs was slightly better than chance (average rank correlation 0.16, positive in 24 of 40 quarters), which is not enough to justify concentrated weights. In December 2015 the estimates put 60/40 on the efficient frontier and made equal weight and risk parity look clearly inefficient (right chart).</p>
+
+<h2>4. Robustness</h2>
+<div class="cap">Table 7 · Sharpe ratio across estimation windows, cost levels and sub-periods</div>
+<table><thead><tr><th rowspan=2>Sharpe ratio</th><th class=r colspan=3>Estimation window (10 bp)</th><th class=r colspan=2>Costs (36 months)</th><th class=r colspan=2>Sub-period (base case)</th></tr><tr><th class=r>24 m</th><th class=r>36 m</th><th class=r>60 m</th><th class=r>0 bp</th><th class=r>25 bp</th><th class=r>2016–20</th><th class=r>2021–25</th></tr></thead><tbody><tr><td>60/40</td><td class=r>0.78</td><td class=r>0.78</td><td class=r>0.78</td><td class=r>0.78</td><td class=r>0.78</td><td class=r>1.09</td><td class=r>0.52</td></tr><tr><td>Equal weight</td><td class=r>0.68</td><td class=r>0.68</td><td class=r>0.68</td><td class=r>0.68</td><td class=r>0.67</td><td class=r>0.88</td><td class=r>0.49</td></tr><tr><td>Minimum variance</td><td class=r>0.71</td><td class=r>0.73</td><td class=r>0.82</td><td class=r>0.74</td><td class=r>0.72</td><td class=r>1.33</td><td class=r>0.37</td></tr><tr class="hl"><td>Maximum Sharpe</td><td class=r>0.78</td><td class=r>1.07</td><td class=r>1.13</td><td class=r>1.08</td><td class=r>1.05</td><td class=r>1.20</td><td class=r>1.05</td></tr><tr><td>Risk parity</td><td class=r>0.69</td><td class=r>0.70</td><td class=r>0.68</td><td class=r>0.70</td><td class=r>0.69</td><td class=r>1.08</td><td class=r>0.45</td></tr></tbody></table>
+<div class="row">
+<div><img src="img/fig7_window.png" alt="Sharpe by window"></div>
+<div><ul>
+<li><b>Estimation window.</b> Maximum Sharpe leads 60/40 with 36- and 60-month windows but not with 24 months, so the lead does not survive a reasonable change to one parameter. Against equal weight, it stays ahead in all nine variants.</li>
+<li><b>Sub-periods.</b> In 2016–2020 minimum variance ranked first and maximum Sharpe second. Maximum Sharpe built its lead in 2021–2025, when gold and US equities were the two strongest assets.</li>
+</ul></div></div>
+<ul>
+<li><b>Costs</b> barely matter: the ranking at 36 months is the same at 0, 10 and 25 bp.</li>
+<li><b>Minimum variance</b> is stable: volatility of 6.7%–6.8% and a Sharpe ratio of 0.70–0.82 in all nine variants.</li>
+<li><b>Ledoit-Wolf shrinkage</b> changes little with six assets (Sharpe ratio of minimum variance 0.73 → 0.71, risk parity 0.70 → 0.70). The scikit-learn estimator shrinks towards a scaled identity matrix, which pulls bond and equity variances together, so risk parity's average bond weight falls from 45% to 34%. With assets this different in volatility, a constant-correlation target would fit better.</li>
+</ul>
+
+<h2>5. Relation to the literature</h2>
+<table class="split"><thead><tr><th style="width:21%">Study</th><th style="width:39%">Finding</th><th>Our evidence</th></tr></thead><tbody>
+<tr><td>Merton (1980)</td><td>Means are far harder to estimate than variances; precision depends on sample length, not frequency.</td><td>Standard errors of 6–9 pp a year on 36-month means.</td></tr>
+<tr><td>Michaud (1989)</td><td>Optimisation tends "to maximize the effects of errors in the input assumptions".</td><td>Maximum Sharpe: 2.1 effective ETFs, at the 60% cap in 31 of 40 quarters.</td></tr>
+<tr><td>Chopra and Ziemba (1993)</td><td>Errors in means are over ten times as damaging as errors in variances.</td><td>Strategies without means had stable risk; maximum Sharpe hinged on them.</td></tr>
+<tr><td>Jagannathan and Ma (2003)</td><td>No-short-sale constraints act like covariance shrinkage and help even when "wrong".</td><td>The 60% cap on AGG defined minimum variance in every quarter.</td></tr>
+<tr><td>Ledoit and Wolf (2004)</td><td>Shrinkage gives a better-conditioned covariance estimator.</td><td>Small effect with six assets; the target matters more.</td></tr>
+<tr><td>DeMiguel, Garlappi and Uppal (2009)</td><td>None of 14 models consistently beats 1/N across seven datasets; 25 assets would need ~3,000 months of data.</td><td>The exception: maximum Sharpe beat equal weight in all nine variants (p = 0.02 in the base case), but not 60/40 robustly.</td></tr>
+<tr><td>Maillard, Roncalli and Teïletche (2010)</td><td>Risk-parity volatility lies between minimum variance and 1/N.</td><td>Holds out of sample: 6.8% &lt; 7.9% &lt; 10.8%.</td></tr>
+<tr><td>Asness, Frazzini and Pedersen (2012)</td><td>Leverage aversion favours safe assets; levered risk parity beat the US market 1926–2010.</td><td>Our unlevered risk parity did not beat 60/40 (0.70 vs. 0.78).</td></tr>
+</tbody></table>
+<p>Our results match the literature with one exception: maximum Sharpe beat equal weight in every variant. DeMiguel et al. report averages across many datasets; a single ten-year path in which recent winners kept winning can favour an optimiser by chance, and the dependence on the window and the sub-period suggests that is what happened here.</p>
+
+<h2>6. Limitations</h2>
+<p><b>Hindsight in the universe:</b> the six ETFs are well known today, and gold and US equities were the strongest assets of the decade, which favours a strategy that concentrates on recent winners. <b>One path:</b> ten years give 40 decisions and one market history. <b>Simplified trading:</b> trades execute at month-end closes without spreads or market impact, costs are a flat 10 bp, and taxes are ignored. <b>Currency:</b> results are in USD; a Swiss investor would face CHF/USD risk or hedging costs. <b>Statistics:</b> the significance test assumes independent, normal returns, and we compare several strategies without adjusting for multiple testing.</p>
+
+<h2>7. Conclusion</h2>
+<p>In this sample the maximum Sharpe portfolio produced the best numbers, but through concentrated bets on recent winners that its own estimates could not justify. An allocator should not rely on mean returns from a few years of data. What holds up is that covariance-only strategies such as minimum variance and risk parity reduce risk reliably, but much of this comes from simple choices such as the bond weight. Constraints and asset mix matter more than the optimiser itself. Next steps: a CHF view with currency hedging, a longer index-based sample, a bootstrap test of Sharpe ratio differences, and Black-Litterman inputs.</p>
+
+<h2>References</h2>
+<ul class="refs">
+<li>Asness, C. S., Frazzini, A. and Pedersen, L. H. (2012). Leverage Aversion and Risk Parity. <i>Financial Analysts Journal</i>, 68(1), 47–59.</li>
+<li>Chopra, V. K. and Ziemba, W. T. (1993). The Effect of Errors in Means, Variances, and Covariances on Optimal Portfolio Choice. <i>Journal of Portfolio Management</i>, 19(2), 6–11.</li>
+<li>DeMiguel, V., Garlappi, L. and Uppal, R. (2009). Optimal Versus Naive Diversification: How Inefficient is the 1/N Portfolio Strategy? <i>Review of Financial Studies</i>, 22(5), 1915–1953.</li>
+<li>Jagannathan, R. and Ma, T. (2003). Risk Reduction in Large Portfolios: Why Imposing the Wrong Constraints Helps. <i>Journal of Finance</i>, 58(4), 1651–1683.</li>
+<li>Jobson, J. D. and Korkie, B. M. (1981). Performance Hypothesis Testing with the Sharpe and Treynor Measures. <i>Journal of Finance</i>, 36(4), 889–908.</li>
+<li>Ledoit, O. and Wolf, M. (2004). A Well-Conditioned Estimator for Large-Dimensional Covariance Matrices. <i>Journal of Multivariate Analysis</i>, 88(2), 365–411.</li>
+<li>Ledoit, O. and Wolf, M. (2008). Robust Performance Hypothesis Testing with the Sharpe Ratio. <i>Journal of Empirical Finance</i>, 15(5), 850–859.</li>
+<li>Maillard, S., Roncalli, T. and Teïletche, J. (2010). The Properties of Equally Weighted Risk Contribution Portfolios. <i>Journal of Portfolio Management</i>, 36(4), 60–70.</li>
+<li>Markowitz, H. (1952). Portfolio Selection. <i>Journal of Finance</i>, 7(1), 77–91.</li>
+<li>Memmel, C. (2003). Performance Hypothesis Testing with the Sharpe Ratio. <i>Finance Letters</i>, 1, 21–23.</li>
+<li>Merton, R. C. (1980). On Estimating the Expected Return on the Market: An Exploratory Investigation. <i>Journal of Financial Economics</i>, 8(4), 323–361.</li>
+<li>Michaud, R. O. (1989). The Markowitz Optimization Enigma: Is 'Optimized' Optimal? <i>Financial Analysts Journal</i>, 45(1), 31–42.</li>
+<li>Data: Yahoo Finance daily adjusted closes for SPY, EFA, EEM, AGG, GLD, VNQ and BIL, October 2010 – December 2025, downloaded 16 December 2026.</li>
+</ul>
+
+<p class="src" style="margin-top:6pt"><b>Reproducibility.</b> <code>python run_analysis.py</code> reproduces all results from the stored prices; <code>python report/build_report.py</code> rebuilds this report with every number read from the results files.</p>
+
+<div class="disc">This report was prepared as a student research exercise for educational purposes only. It is not investment advice and not a solicitation to buy or sell any security. Past performance in a backtest does not predict future results.</div>
+</body></html>

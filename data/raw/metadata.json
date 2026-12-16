@@ -1,0 +1,20 @@
+{
+  "quelle": "Yahoo Finance Chart-API (query1.finance.yahoo.com/v8/finance/chart)",
+  "feld": "adjclose (um Ausschuettungen und Splits bereinigter Schlusskurs, USD); zusaetzlich unbereinigte Schlusskurse und Ausschuettungen fuer die Handrechnung",
+  "intervall": "1d",
+  "zeitraum_angefragt": [
+    "2010-10-01",
+    "2026-01-01"
+  ],
+  "abgerufen_am_utc": "2026-12-16T14:39:14+00:00",
+  "kuerzel": [
+    "SPY",
+    "EFA",
+    "EEM",
+    "AGG",
+    "GLD",
+    "VNQ",
+    "BIL"
+  ],
+  "hinweis": "Bereinigte Kurse werden von Yahoo rueckwirkend skaliert. Das Niveau kann sich bei spaeterem Abruf aendern, die Renditen kaum."
+}
